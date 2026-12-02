@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://l9m5w.shop/3/rd.php?url=/j/TAGkTZy");
+  window.location.replace("https://smotrim-filmix.xyz/Planeta-2026-G9nds/7486");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
