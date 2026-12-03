@@ -3,8 +3,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/:slug([A-Za-z0-9_-]+)",
-      "destination": "/:slug.html"
+      "source": "/Dev-2026-B2er",
+      "destination": "/Dev-2026-B2er.html"
     }
   ]
 }
